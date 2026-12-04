@@ -1,0 +1,51 @@
+Third-party material in this directory
+======================================
+
+Only the sources that are actually present here are listed.
+
+1. sm-inter_rater.py, sm-mediation.py, sm-meta_analysis.py, sm-power.py
+   Verbatim source files from statsmodels (https://www.statsmodels.org),
+   used as a code corpus for the experiments (not executed by the study).
+   Licence: BSD 3-Clause. Some of the files carry no notice in their own
+   header; the licence below applies to all four.
+
+   Copyright (c) statsmodels developers. All rights reserved.
+
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+
+     a. Redistributions of source code must retain the above copyright
+        notice, this list of conditions and the following disclaimer.
+
+     b. Redistributions in binary form must reproduce the above copyright
+        notice, this list of conditions and the following disclaimer in the
+        documentation and/or other materials provided with the distribution.
+
+     c. Neither the name of statsmodels nor the names of its contributors
+        may be used to endorse or promote products derived from this software
+        without specific prior written permission.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+   AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+   ARE DISCLAIMED. IN NO EVENT SHALL STATSMODELS OR CONTRIBUTORS BE LIABLE FOR
+   ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+   DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+   SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+   CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+   LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+   OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGE.
+
+2. fr-2026-*.txt
+   Federal Register documents (Government Publishing Office, federalregister.gov).
+   Works of the United States government; public domain in the United States
+   (17 U.S.C. 105).
+
+3. quakes.geojson
+   USGS earthquake feed (earthquake.usgs.gov), "Magnitude 2.5+ Earthquakes,
+   Past Week". Work of the United States Geological Survey; public domain
+   (US government work).
+
+No Python standard-library fragments and no font files are included in this
+directory or elsewhere in the package.

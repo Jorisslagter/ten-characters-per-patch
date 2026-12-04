@@ -1,0 +1,189 @@
+== counts 347 132
+
+== 1. timestamps; lock line: 2026-12-01T18:28:36Z (UTC; local = UTC+1)
+main first start 2026-12-01T19:28:36 last start 2026-12-01T19:36:46
+post first start 2026-12-01T19:34:34 last start 2026-12-01T19:41:11
+smoke files 8 starts ['2026-12-01T19:26:41'] ['2026-12-01T19:27:41']
+main calls started strictly before first post call: 253 ; at same second: 1
+main calls started before lock second 19:28:36: 0
+
+== 2. materials
+hashes 1800 distinct 1800 | doc chars mean 20163.25 min 20152 max 20177 | line length mean 133.4
+X1 p5 Opus stored chars: [20152, 20154, 20158] ... mean 20163.25
+
+== 3. independent hash scoring (arm: correct/n, docs, docs with error)
+fable-5-2:p4:low:r1              160/160 docs 4 docs_err 0 abst 0
+fable-5-2:p5:low:r1              239/240 docs 6 docs_err 1 abst 0
+fable-5-2:p6:low:r1              132/160 docs 4 docs_err 4 abst 0
+fable-5-2:p7:low:r1              152/160 docs 4 docs_err 3 abst 0
+fable-5-2:rgba:low:r1            0/120 docs 3 docs_err 3 abst 119
+fable-5-2:text:low:r1            240/240 docs 6 docs_err 0 abst 0
+haiku-5-5:p4:low:r1              160/160 docs 4 docs_err 0 abst 0
+haiku-5-5:p5:low:r1              224/240 docs 6 docs_err 5 abst 5
+haiku-5-5:p6:low:r1              0/160 docs 4 docs_err 4 abst 160
+haiku-5-5:p7:low:r1              1/160 docs 4 docs_err 4 abst 159
+haiku-5-5:text:low:r1            240/240 docs 6 docs_err 0 abst 0
+opus-5-5:alpha:low:r1            0/80 docs 2 docs_err 2 abst 80
+opus-5-5:k5:low:r1               240/240 docs 6 docs_err 0 abst 0
+opus-5-5:k6:low:r1               479/480 docs 12 docs_err 1 abst 0
+opus-5-5:m6:low:r1               429/480 docs 12 docs_err 12 abst 49
+opus-5-5:p4:low:r1               240/240 docs 6 docs_err 0 abst 0
+opus-5-5:p5:high:r1              240/240 docs 6 docs_err 0 abst 0
+opus-5-5:p5:low:r1               480/480 docs 12 docs_err 0 abst 0
+opus-5-5:p6-ng:low:r1            478/480 docs 12 docs_err 1 abst 0
+opus-5-5:p6:low:r1               477/480 docs 12 docs_err 2 abst 0
+opus-5-5:p6:low:r2               240/240 docs 6 docs_err 0 abst 0
+opus-5-5:p6:low:r3               240/240 docs 6 docs_err 0 abst 0
+opus-5-5:p7:low:r1               240/240 docs 6 docs_err 0 abst 0
+opus-5-5:rgb3:low:r1             0/240 docs 6 docs_err 6 abst 240
+opus-5-5:rgba:low:r1             0/240 docs 6 docs_err 6 abst 239
+opus-5-5:s6:low:r1               478/480 docs 12 docs_err 2 abst 0
+opus-5-5:t6:low:r1               480/480 docs 12 docs_err 0 abst 0
+opus-5-5:text:high:r1            240/240 docs 6 docs_err 0 abst 0
+opus-5-5:text:low:r1             480/480 docs 12 docs_err 0 abst 0
+post:fable-5-2:k6:low:r1         159/160 docs 4 docs_err 1 abst 0
+post:fable-5-2:k7:low:r1         154/160 docs 4 docs_err 2 abst 0
+post:fable-5-2:s6:low:r1         159/160 docs 4 docs_err 1 abst 1
+post:fable-5-2:s7:low:r1         156/160 docs 4 docs_err 2 abst 0
+post:fable-5-2:t6:low:r1         157/160 docs 4 docs_err 2 abst 0
+post:fable-5-2:t7:low:r1         153/160 docs 4 docs_err 2 abst 1
+post:haiku-5-5:k6:low:r1         7/160 docs 4 docs_err 4 abst 152
+post:haiku-5-5:k7:low:r1         0/160 docs 4 docs_err 4 abst 160
+post:haiku-5-5:s6:low:r1         72/160 docs 4 docs_err 4 abst 81
+post:haiku-5-5:s7:low:r1         0/160 docs 4 docs_err 4 abst 160
+post:haiku-5-5:t6:low:r1         53/160 docs 4 docs_err 4 abst 93
+post:haiku-5-5:t7:low:r1         0/160 docs 4 docs_err 4 abst 160
+post:opus-5-5:k7:low:r1          238/240 docs 6 docs_err 2 abst 0
+post:opus-5-5:k8:low:r1          236/240 docs 6 docs_err 3 abst 3
+post:opus-5-5:k9:low:r1          226/240 docs 6 docs_err 6 abst 1
+post:opus-5-5:p8:low:r1          230/240 docs 6 docs_err 6 abst 2
+post:opus-5-5:s7:low:r1          239/240 docs 6 docs_err 1 abst 0
+post:opus-5-5:s8:low:r1          238/240 docs 6 docs_err 1 abst 0
+post:opus-5-5:s9:low:r1          213/240 docs 6 docs_err 6 abst 2
+post:opus-5-5:t7:low:r1          240/240 docs 6 docs_err 0 abst 0
+post:opus-5-5:t8:low:r1          233/240 docs 6 docs_err 4 abst 2
+post:opus-5-5:t9:low:r1          224/240 docs 6 docs_err 5 abst 0
+post:sonnet-5-5:k6:low:r1        156/160 docs 4 docs_err 2 abst 0
+post:sonnet-5-5:k7:low:r1        154/160 docs 4 docs_err 3 abst 1
+post:sonnet-5-5:s6:low:r1        158/160 docs 4 docs_err 1 abst 0
+post:sonnet-5-5:s7:low:r1        156/160 docs 4 docs_err 3 abst 0
+post:sonnet-5-5:t6:low:r1        156/160 docs 4 docs_err 3 abst 0
+post:sonnet-5-5:t7:low:r1        153/160 docs 4 docs_err 4 abst 0
+sonnet-5-5:p4:low:r1             160/160 docs 4 docs_err 0 abst 0
+sonnet-5-5:p5:low:r1             240/240 docs 6 docs_err 0 abst 0
+sonnet-5-5:p6:low:r1             145/160 docs 4 docs_err 4 abst 0
+sonnet-5-5:p7:low:r1             158/160 docs 4 docs_err 2 abst 0
+sonnet-5-5:text:low:r1           240/240 docs 6 docs_err 0 abst 0
+-- mismatches against results.json (arms with effort low, rep 1):
+mismatches: 0
+
+== 4. bounds
+1-0.05^(1/480) = 0.62%
+1-0.05^(1/240) = 1.24%
+1-0.05^(1/120) = 2.47%
+1-0.05^(1/80) = 3.68%
+1-0.05^(1/160) = 1.85%
+1-0.05^(1/48) = 6.05%
+1-0.05^(1/24) = 11.73%
+1-0.05^(1/12) = 22.09%
+1-0.05^(1/6) = 39.30%
+one-sided 95% CP upper 1/240 = 1.96%, 2/240 = 2.60%
+CP two-sided 145/160: 85.0-94.7
+CP two-sided 132/160: 75.7-88.0
+CP two-sided 158/160: 95.6-99.8
+CP two-sided 152/160: 90.4-97.8
+CP two-sided 240/240: 98.5-100.0
+CP two-sided 0/160: 0.0-2.3
+CP two-sided 1/160: 0.0-3.4
+CP two-sided 477/480: 98.2-99.9
+H4 one-sided bounds 0/3, 0/15, 0/28: [63.2, 18.1, 10.1]
+H1/H2 opus-5-5: page err 0/480 text err 0; own bootstrap 95th pct 0.00 pp; per-doc page errors [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+H1/H2 sonnet-5-5: page err 0/240 text err 0; own bootstrap 95th pct 0.00 pp; per-doc page errors [0, 0, 0, 0, 0, 0]
+H1/H2 fable-5-2: page err 1/240 text err 0; own bootstrap 95th pct 1.25 pp; per-doc page errors [0, 0, 1, 0, 0, 0]
+H1/H2 haiku-5-5: page err 16/240 text err 0; own bootstrap 95th pct 8.75 pp; per-doc page errors [3, 4, 2, 4, 0, 3]
+H3a p6-p5: per-doc diff [0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 1, 0]; exact sign-flip two-sided p=0.5, one-sided p=0.25
+H3b p6-k6: per-doc diff [0, 0, 0, 0, 0, 0, 0, 2, -1, 0, 1, 0]; exact sign-flip two-sided p=0.75, one-sided p=0.375
+X4 ng-p6: per-doc diff [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 0]; exact sign-flip two-sided p=1, one-sided p=1
+m6-p6: per-doc diff [5, 7, 1, 5, 5, 4, 6, 4, 3, 4, 2, 2]; exact sign-flip two-sided p=0.0004883, one-sided p=0.0002441
+sonnet p6-p7: per-doc diff [1, 4, 6, 2]; exact sign-flip two-sided p=0.125, one-sided p=0.0625
+fable p6-p7: per-doc diff [9, 2, 6, 3]; exact sign-flip two-sided p=0.125, one-sided p=0.0625
+
+== 5. clustering of errors (arms with >=5 errors): per-page error counts and ANOVA ICC at page and document level
+fable-5-2:p6:low:r1            errors 28/160  page errs (desc) [4, 3, 3, 2, 2, 2, 2, 2]  ICC_page -0.034 deff_page 0.69  ICC_doc -0.005 deff_doc 0.80
+fable-5-2:p7:low:r1            errors 8/160  page errs (desc) [2, 2, 1, 1, 1, 1, 0, 0]  ICC_page 0.013 deff_page 1.11  ICC_doc 0.036 deff_doc 2.42
+haiku-5-5:p5:low:r1            errors 16/240  page errs (desc) [2, 2, 2, 1, 1, 1, 1, 1]  ICC_page -0.023 deff_page 0.79  ICC_doc -0.002 deff_doc 0.91
+haiku-5-5:p7:low:r1            errors 159/160  page errs (desc) [10, 10, 10, 10, 10, 10, 10, 10]  ICC_page -0.000 deff_page 1.00  ICC_doc 0.000 deff_doc 1.00
+opus-5-5:m6:low:r1             errors 51/480  page errs (desc) [3, 3, 3, 3, 2, 2, 2, 2]  ICC_page -0.005 deff_page 0.96  ICC_doc -0.005 deff_doc 0.82
+post:fable-5-2:k7:low:r1       errors 6/160  page errs (desc) [2, 2, 1, 1, 0, 0, 0, 0]  ICC_page 0.047 deff_page 1.42  ICC_doc 0.038 deff_doc 2.50
+post:fable-5-2:t7:low:r1       errors 7/160  page errs (desc) [2, 2, 1, 1, 1, 0, 0, 0]  ICC_page 0.028 deff_page 1.25  ICC_doc 0.038 deff_doc 2.50
+post:haiku-5-5:k6:low:r1       errors 153/160  page errs (desc) [10, 10, 10, 10, 10, 10, 10, 10]  ICC_page 0.470 deff_page 5.23  ICC_doc 0.097 deff_doc 4.78
+post:haiku-5-5:s6:low:r1       errors 88/160  page errs (desc) [10, 10, 9, 9, 9, 9, 8, 7]  ICC_page 0.502 deff_page 5.51  ICC_doc 0.356 deff_doc 14.90
+post:haiku-5-5:t6:low:r1       errors 107/160  page errs (desc) [10, 10, 10, 10, 10, 10, 10, 10]  ICC_page 0.618 deff_page 6.56  ICC_doc 0.634 deff_doc 25.72
+post:opus-5-5:k9:low:r1        errors 14/240  page errs (desc) [2, 2, 2, 2, 1, 1, 1, 1]  ICC_page 0.010 deff_page 1.09  ICC_doc 0.001 deff_doc 1.03
+post:opus-5-5:p8:low:r1        errors 10/240  page errs (desc) [1, 1, 1, 1, 1, 1, 1, 1]  ICC_page -0.041 deff_page 0.63  ICC_doc -0.002 deff_doc 0.91
+post:opus-5-5:s9:low:r1        errors 27/240  page errs (desc) [5, 3, 3, 2, 2, 2, 2, 1]  ICC_page 0.065 deff_page 1.58  ICC_doc 0.020 deff_doc 1.76
+post:opus-5-5:t8:low:r1        errors 7/240  page errs (desc) [2, 1, 1, 1, 1, 1, 0, 0]  ICC_page 0.007 deff_page 1.06  ICC_doc 0.005 deff_doc 1.20
+post:opus-5-5:t9:low:r1        errors 16/240  page errs (desc) [2, 2, 2, 2, 2, 1, 1, 1]  ICC_page 0.007 deff_page 1.07  ICC_doc 0.022 deff_doc 1.86
+post:sonnet-5-5:k7:low:r1      errors 6/160  page errs (desc) [2, 1, 1, 1, 1, 0, 0, 0]  ICC_page 0.006 deff_page 1.06  ICC_doc 0.004 deff_doc 1.15
+post:sonnet-5-5:t7:low:r1      errors 7/160  page errs (desc) [3, 1, 1, 1, 1, 0, 0, 0]  ICC_page 0.063 deff_page 1.57  ICC_doc -0.012 deff_doc 0.55
+sonnet-5-5:p6:low:r1           errors 15/160  page errs (desc) [4, 3, 2, 2, 1, 1, 1, 1]  ICC_page 0.087 deff_page 1.78  ICC_doc 0.031 deff_doc 2.20
+-- what the H1 zero-error bound becomes if the effective n is n/deff:
+deff    1: Opus n=480 -> 0.62 pp; Sonnet n=240 -> 1.24 pp
+deff  1.5: Opus n=480 -> 0.93 pp; Sonnet n=240 -> 1.85 pp
+deff    2: Opus n=480 -> 1.24 pp; Sonnet n=240 -> 2.47 pp
+deff    3: Opus n=480 -> 1.85 pp; Sonnet n=240 -> 3.68 pp
+deff    4: Opus n=480 -> 2.47 pp; Sonnet n=240 -> 4.87 pp
+deff   10: Opus n=480 -> 6.05 pp; Sonnet n=240 -> 11.73 pp
+deff   40: Opus n=480 -> 22.09 pp; Sonnet n=240 -> 39.30 pp
+
+== 6. Fable p6 (renderer A, 12 chars/patch) near misses
+near misses 27 | items with >=1 a->e 19 | a->e substitutions 19
+
+== 7. output tokens: total (result event) vs sum over requests
+calls 347 equal 0 median diff 9 min 7 max 7380
+calls with thinking > total output: 0
+
+== 8. regenerate tool bundles and compare with stored bundle_sha (doc 1 and doc 7)
+KRIMP_BIN = $SCRATCH/exp/../../tokenizer/bin/krimp exists False
+alpha  d1: MATCH stored f374b8a91373 regenerated f374b8a91373
+k5     d1: ERROR FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH
+k6     d1: ERROR FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH
+k6     d7: ERROR FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH
+k7     d1: ERROR FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH
+k8     d1: ERROR FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH
+k9     d1: ERROR FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH
+m6     d1: MATCH stored b728074e1341 regenerated b728074e1341
+m6     d7: MATCH stored a8e79a1cf5b9 regenerated a8e79a1cf5b9
+p4     d1: MATCH stored 15d1f62676ce regenerated 15d1f62676ce
+p5     d1: MATCH stored d96721ae197e regenerated d96721ae197e
+p5     d7: MATCH stored bd0027d9740f regenerated bd0027d9740f
+p6     d1: MATCH stored fffb266a70a3 regenerated fffb266a70a3
+p6     d7: MATCH stored bd9fcf676c26 regenerated bd9fcf676c26
+p6-ng  d1: MATCH stored 4292db102bc6 regenerated 4292db102bc6
+p6-ng  d7: MATCH stored 5819eeaf6667 regenerated 5819eeaf6667
+p7     d1: MATCH stored bd5c82f04ee9 regenerated bd5c82f04ee9
+p8     d1: MATCH stored 049aa7640193 regenerated 049aa7640193
+rgb3   d1: MATCH stored 3bccb67c709d regenerated 3bccb67c709d
+rgba   d1: MATCH stored f943e552bbbe regenerated f943e552bbbe
+s6     d1: MATCH stored 1d40d4e4b70d regenerated 1d40d4e4b70d
+s6     d7: MATCH stored f32a95dd9cf2 regenerated f32a95dd9cf2
+s7     d1: MATCH stored d0fdcc4f3c15 regenerated d0fdcc4f3c15
+s8     d1: MATCH stored ed65944f47b6 regenerated ed65944f47b6
+s9     d1: MATCH stored daef81321a52 regenerated daef81321a52
+t6     d1: MATCH stored 5c8039df2001 regenerated 5c8039df2001
+t6     d7: MATCH stored 862a79ac1796 regenerated 862a79ac1796
+t7     d1: MATCH stored efd8de9fe577 regenerated efd8de9fe577
+t8     d1: MATCH stored 663dab6101d6 regenerated 663dab6101d6
+t9     d1: MATCH stored c832cd81b4e8 regenerated c832cd81b4e8
+text   d1: MATCH stored e0f9224b7033 regenerated e0f9224b7033
+text   d7: MATCH stored 0f8963594129 regenerated 0f8963594129
+
+== 9. prose page errors
+opus [1, 25, 'continue'] truth 'ESG objectives. ------------------------------------------- value 'ESG objectives.'
+sonnet [0, 6, 'continue'] truth 'that do not' value 'and products that'
+sonnet [0, 7, 'continue'] truth 'that they be' value 'to consumers and'
+sonnet [1, 25, 'continue'] truth 'ESG objectives. ------------------------------------------- value 'ESG objectives. ----------'
+sonnet [2, 23, 'continue'] truth 'via webinar. We' value 'or virtually via'
+
+== 10. served ['claude-fable-5-2', 'claude-haiku-5-5', 'claude-opus-5-5', 'claude-sonnet-5-5'] cli ['2.1.333']
+retries 0 failures 0 requests!=2 0

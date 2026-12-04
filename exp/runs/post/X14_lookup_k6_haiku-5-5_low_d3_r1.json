@@ -1,0 +1,74 @@
+{
+"answer": "3: 622\n1: ?\n2: ?\n4: ?\n5: ?\n6: ?\n7: ?\n8: ?\n9: ?\n10: ?\n11: ?\n12: ?\n13: ?\n14: ?\n15: ?\n16: ?\n17: ?\n18: ?\n19: ?\n20: ?\n21: ?\n22: ?\n23: ?\n24: ?\n25: ?\n26: ?\n27: ?\n28: ?\n29: ?\n30: ?\n31: ?\n32: ?\n33: ?\n34: ?\n35: ?\n36: ?\n37: ?\n38: ?\n39: ?\n40: ?\n41: ?\n42: ?\n43: ?\n44: ?\n45: ?\n46: ?\n47: ?\n48: ?\n49: ?\n50: ?",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1968,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2044,
+"cache_read_input_tokens": 1968,
+"output_tokens": 4
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4012,
+"cache_read_input_tokens": 1968,
+"output_tokens": 1611
+},
+"thinking": 1327,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-haiku-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 9132,
+"call": {
+"x": "X14",
+"task": "lookup",
+"cond": "k6",
+"model": "claude-haiku-5-5",
+"doc": 3,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:35:32",
+"tries": 1,
+"chars": 20177,
+"bundle_sha": "19302792f12aec16d27184378ce7a4d5469f613fe80d9509dc71c27d743c3e56",
+"prompt_sha": "c3c465976df0d7f11c6b07d397fc585f34cf33eeb6ffceeb9083c0a6242d834d",
+"meta": {
+"px": [
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+]
+],
+"patches": 1872
+}
+}

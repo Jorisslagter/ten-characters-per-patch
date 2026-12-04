@@ -1,0 +1,74 @@
+{
+"answer": "1: 10\n2: step_019\n3: 9ee7d83e9eb5\n4: 5568a0c2457d\n5: df9680125d27\n6: 43beae283fbe\n7: 20\n8: step_085\n9: 25a8cde2c753\n10: 6dcc02c63e16\n11: step_007\n12: 8",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1312,
+"cache_read_input_tokens": 0,
+"output_tokens": 25
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2488,
+"cache_read_input_tokens": 1312,
+"output_tokens": 3
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 3800,
+"cache_read_input_tokens": 1312,
+"output_tokens": 2505
+},
+"thinking": 2366,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-sonnet-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 18906,
+"call": {
+"x": "X8s",
+"task": "computed",
+"cond": "p5",
+"model": "claude-sonnet-5-5",
+"doc": 12,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:33:48",
+"tries": 1,
+"chars": 20161,
+"bundle_sha": "daeaec8b6a189b7841a523abbed7ab4a68eb97e9246fb5d79d7c237e9bd73ec0",
+"prompt_sha": "8e6e6d74d671753ec65befa225b9c3f09f3129b31a6535aad00320c0e35a5f67",
+"meta": {
+"px": [
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+]
+],
+"patches": 2340
+}
+}

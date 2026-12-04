@@ -1,0 +1,74 @@
+{
+"answer": "1: 15\n2: 1796113187040\n3: 51.711\n4: 1796015713155\n5: 1796018398291\n6: 197\n7: 0.3\n8: 191\n9: 177.2714\n10: 0.4\n11: 44\n12: 179\n13: 12\n14: 1796077432958\n15: 191\n16: 212\n17: 47\n18: -64.9973333333333\n19: 1796026380057\n20: 13\n21: 83\n22: 1796023923040\n23: 271\n24: 284\n25: 51.759\n26: 12\n27: 177\n28: 51.8525\n29: 90\n30: 51.885",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1795,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2332,
+"cache_read_input_tokens": 1795,
+"output_tokens": 9
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4127,
+"cache_read_input_tokens": 1795,
+"output_tokens": 364
+},
+"thinking": 134,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-opus-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 4697,
+"call": {
+"x": "X7",
+"task": "json",
+"cond": "p5",
+"model": "claude-opus-5-5",
+"doc": 1,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:29:41",
+"tries": 1,
+"chars": 19892,
+"bundle_sha": "e252c67e7b6a63196cbf93491b9c2bb7e39ffd857c672c012ba81ec63fb669c8",
+"prompt_sha": "b638f7dcd14618a7f64bdb62bb31ff1267ad94e65c7c9957c3401b9fba5c6fc6",
+"meta": {
+"px": [
+[
+1092,
+392
+],
+[
+1092,
+392
+],
+[
+1092,
+392
+],
+[
+1092,
+392
+]
+],
+"patches": 2184
+}
+}

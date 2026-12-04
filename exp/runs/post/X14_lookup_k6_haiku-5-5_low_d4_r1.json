@@ -1,0 +1,74 @@
+{
+"answer": "1: 4246\n2: ?\n3: ?\n4: ?\n5: ?\n6: ?\n7: ?\n8: ?\n9: ?\n10: ?\n11: ?\n12: ?\n13: ?\n14: ?\n15: ?\n16: 518\n17: ?\n18: ?\n19: ?\n20: ?\n21: ?\n22: ?\n23: ?\n24: ?\n25: ?\n26: ?\n27: ?\n28: ?\n29: ?\n30: ?\n31: ?\n32: ?\n33: ?\n34: ?\n35: ?\n36: ?\n37: ?\n38: ?\n39: ?\n40: ?\n41: ?\n42: ?\n43: ?\n44: ?\n45: ?\n46: ?\n47: ?\n48: ?\n49: ?\n50: ?\n\nNote: the document is four low-resolution page images, and most digits and hashes are too small for me to read reliably, so I've left them as ?. The two answers I did give are the ones I could read clearly, though 4246 and 518 are not fully certain either.",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1968,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2044,
+"cache_read_input_tokens": 1968,
+"output_tokens": 6
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4012,
+"cache_read_input_tokens": 1968,
+"output_tokens": 1516
+},
+"thinking": 1152,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-haiku-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 8482,
+"call": {
+"x": "X14",
+"task": "lookup",
+"cond": "k6",
+"model": "claude-haiku-5-5",
+"doc": 4,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:40:23",
+"tries": 1,
+"chars": 20158,
+"bundle_sha": "39c9b2396467d631c93948b05c55d1fe7b8cd2388ab29a31940faef40233f8fd",
+"prompt_sha": "0e3d6cdede26d945adf0b9116cde3eaf333ea15b67b02b0f29394baab0cfa346",
+"meta": {
+"px": [
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+]
+],
+"patches": 1872
+}
+}

@@ -1,0 +1,74 @@
+{
+"answer": "1: Department's objective in\n2: engage in shareholder\n3: 1981; to Mr.\n4: enhance the value\n5: to serve the\n6: warned that ``[p]lan\n7: 23, 1990; and\n8: economic interests, including\n9: with respect to\n10: material effect on\n11: IB 2016-01 in\n12: are shares of\n13: factors that may\n14: fiduciaries are not\n15: degree, plan fiduciaries\n16: further noted that\n17: risk and return\n18: monitor decisions made\n19: investment as a\n20: that management of\n21: the focus of\n22: a prudent fiduciary\n23: not ineluctably follow\n24: as ``monitoring or\n25: ESG objectives. ----------\n26: further amended the\n27: offer participants an\n28: or retaining designated\n29: expected rate of\n30: to companies that",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2096,
+"cache_read_input_tokens": 0,
+"output_tokens": 25
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 3112,
+"cache_read_input_tokens": 2096,
+"output_tokens": 3
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 5208,
+"cache_read_input_tokens": 2096,
+"output_tokens": 314
+},
+"thinking": 6,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-sonnet-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 5615,
+"call": {
+"x": "X7s",
+"task": "prose",
+"cond": "p5",
+"model": "claude-sonnet-5-5",
+"doc": 1,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:33:34",
+"tries": 1,
+"chars": 19951,
+"bundle_sha": "385639a5e53a34a67bb4aea58151817111451323e12dfbbfc3c54ad259ae9dee",
+"prompt_sha": "500a41dcf62c25eadc11a11d3a1ccf7f1b5eec909bec1fa506c696b84fe8885e",
+"meta": {
+"px": [
+[
+1092,
+532
+],
+[
+1092,
+532
+],
+[
+1092,
+532
+],
+[
+1092,
+532
+]
+],
+"patches": 2964
+}
+}

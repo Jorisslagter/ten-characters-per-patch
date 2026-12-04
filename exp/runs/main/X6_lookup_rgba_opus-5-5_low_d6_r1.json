@@ -1,0 +1,62 @@
+{
+"answer": "The document came back as an image with four overlapping text layers. I could not read any of the requested values reliably, so all are marked \"?\".\n\n1: ?\n2: ?\n3: ?\n4: ?\n5: ?\n6: ?\n7: ?\n8: ?\n9: ?\n10: ?\n11: ?\n12: ?\n13: ?\n14: ?\n15: ?\n16: ?\n17: ?\n18: ?\n19: ?\n20: ?\n21: ?\n22: ?\n23: ?\n24: ?\n25: ?\n26: ?\n27: ?\n28: ?\n29: ?\n30: ?\n31: ?\n32: ?\n33: ?\n34: ?\n35: ?\n36: ?\n37: ?\n38: ?\n39: ?\n40: ?\n41: ?\n42: ?\n43: ?\n44: ?\n45: ?\n46: ?\n47: ?\n48: ?\n49: ?\n50: ?",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1940,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 831,
+"cache_read_input_tokens": 1940,
+"output_tokens": 291
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 2771,
+"cache_read_input_tokens": 1940,
+"output_tokens": 324
+},
+"thinking": 0,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-opus-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 4945,
+"call": {
+"x": "X6",
+"task": "lookup",
+"cond": "rgba",
+"model": "claude-opus-5-5",
+"doc": 6,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:35:50",
+"tries": 1,
+"chars": 20154,
+"bundle_sha": "313def8c74cd71a8372a4190c76574d26aaf88479d950d59127ca8656e378ad3",
+"prompt_sha": "292d46ea814512a66b8c27aa0ba92d7ab63930fa5484edf3229df7d928e4424d",
+"meta": {
+"px": [
+[
+1092,
+420
+]
+],
+"patches": 585
+}
+}

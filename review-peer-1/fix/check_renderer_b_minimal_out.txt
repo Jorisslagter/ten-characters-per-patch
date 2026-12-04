@@ -1,0 +1,2 @@
+KRIMP_BIN $SCRATCH/rbmin/target/release/renderer_b
+renderer B bundles matching stored bundle_sha: 60/60

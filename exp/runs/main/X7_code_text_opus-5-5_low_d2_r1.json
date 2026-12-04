@@ -1,0 +1,54 @@
+{
+"answer": "1: sample statistics and mean estimates\n2: computed for the mean difference ``mean1 - mean2``\n3: using ``exp`` function.\n4: / nobs1 / nobs2 + smd_bc**2 / 2 / (nobs - 3.94)\n5: columns, used when creating summary DataFrame.\n6: mmary_frame(alpha=alpha, use_t=use_t)\n7: np.sqrt(p1)) - np.arcsin(np.sqrt(p2))\n8: Using normal distribution for \"\n9: to handle zero counts.\n10: still change. This is currently intended for support of\n11: that method has been called.\n12: test uses chisquare distribution.\n13: instance with columns\n14: does not provide details about individual samples.\n15: 2009. Introduction to Meta-Analysis.\n16: = arcsin(sqrt(p1)) - arcsin(sqrt(p2))\n17: then confidence intervals and hypothesis tests are\n18: df[[\"ci_low\", \"ci_upp\"]] - res_df[[\"eff\"]].values)\n19: mean difference with bias correction as effect size.\n20: t_like(zero_correction, \"zero_correction\", optional=False)\n21: pvalue=pvalue, df=self.k - 1, distribution=\"chi2\"\n22: sizes for effect sizes using meta-analysis\n23: alpha=0.05, use_t=None):\n24: depending on `use_t`.\n25: == 0) | (count1 == nobs1)\n26: e_ci[(alpha, use_t)]\n27: already in results for other than normal\n28: if zero_kwds is None else zero_kwds\n29: * (nobs1 - 1) + sd2**2 * (nobs2 - 1)) / (nobs1 + nobs2 - 2)\n30: default (1e-6, 1 - 1e-6) if zero_correction=\"clip\"",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1746,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 7745,
+"cache_read_input_tokens": 1746,
+"output_tokens": 618
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 9491,
+"cache_read_input_tokens": 1746,
+"output_tokens": 651
+},
+"thinking": 0,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-opus-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 6339,
+"call": {
+"x": "X7",
+"task": "code",
+"cond": "text",
+"model": "claude-opus-5-5",
+"doc": 2,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:34:44",
+"tries": 1,
+"chars": 19936,
+"bundle_sha": "541b751eaaf7f1f954a7c14070baa5db012f57b1e092c23e04c0f69d38423c05",
+"prompt_sha": "bb6486da231f140521a51b6b52e416096ed5f8c7e99c2bb2267ad89f618ef502",
+"meta": {}
+}

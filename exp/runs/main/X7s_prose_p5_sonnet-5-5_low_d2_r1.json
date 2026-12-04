@@ -1,0 +1,74 @@
+{
+"answer": "1: time for the\n2: the ciliate-leaf tickseed,\n3: flower heads, but\n4: July 1, 1994\n5: 45-51; Chafin 2020,\n6: 355). The only\n7: species. Conversely, we\n8: the population level\n9: and less than\n10: on this proposal,\n11: fast individuals in\n12: adapted to the\n13: the number of\n14: range (Poiret 1811,\n15: populations in our\n16: https://www.regulations.gov under Docket\n17: is the foundation\n18: a population's genetic\n19: one individual (genet),\n20: to the species'\n21: scientific information documented\n22: high level of\n23: or virtually via\n24: Those comments were\n25: information indicating that\n26: of flowering stems\n27: each flower can\n28: the projected extirpation\n29: with moderate or\n30: of conducting the",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2088,
+"cache_read_input_tokens": 0,
+"output_tokens": 25
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2488,
+"cache_read_input_tokens": 2088,
+"output_tokens": 3
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4576,
+"cache_read_input_tokens": 2088,
+"output_tokens": 315
+},
+"thinking": 8,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-sonnet-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 5223,
+"call": {
+"x": "X7s",
+"task": "prose",
+"cond": "p5",
+"model": "claude-sonnet-5-5",
+"doc": 2,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:36:20",
+"tries": 1,
+"chars": 19311,
+"bundle_sha": "fef8ec31fc9a961f2ee6fa898c42077bd8b7ef85caf2f58698e715510ad283cb",
+"prompt_sha": "c19fdbfcfcc8d0d91eab64e9e62211a07d689893699b8ac003c10f5527994537",
+"meta": {
+"px": [
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+]
+],
+"patches": 2340
+}
+}

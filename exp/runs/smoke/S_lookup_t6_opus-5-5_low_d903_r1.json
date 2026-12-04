@@ -1,0 +1,74 @@
+{
+"answer": "1: 985c81b17749\n2: 974c07459f97\n3: 689189029740\n4: a8b752a45f7e\n5: 926\n6: 821d7e13ceb3\n7: 087816e87756\n8: c7dc38c946d0\n9: 2ecd5cb5c9a7\n10: 9ea3ee22628c\n11: a7b5eb80db81\n12: 960e683da6b0\n13: 6211\n14: daa6c0036e36\n15: 40bd567fd3c1\n16: cea5585bf662\n17: 923dc10814ba\n18: 9272\n19: 80d21732cfa5\n20: 319d772b3cdf\n21: c309eb578957\n22: 3840\n23: 71cc9879732a\n24: b58dbeab055a\n25: 2cfaa218d5cf\n26: 65b15b92bba1\n27: 1677\n28: 128\n29: 35f551b8b0b3\n30: b5ac475995cb\n31: bad71db7f23f\n32: d456f66580a2\n33: ef242f849f2e\n34: 91beed9cd8d0\n35: dea530a59cd8\n36: 0d41cf7d41ef\n37: 7369ab0ea85b\n38: 8447e0534d5e\n39: 984843643b8b\n40: 443\n41: b7317d82c966\n42: 745686551385\n43: 66cdc4b50eb8\n44: 979b49643ae6\n45: 822\n46: 883ff8ccd85c\n47: 22bf088e3d26\n48: 431\n49: 51b50f32749d\n50: 1745",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1940,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2020,
+"cache_read_input_tokens": 1940,
+"output_tokens": 516
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 3960,
+"cache_read_input_tokens": 1940,
+"output_tokens": 549
+},
+"thinking": 0,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-opus-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 5661,
+"call": {
+"x": "S",
+"task": "lookup",
+"cond": "t6",
+"model": "claude-opus-5-5",
+"doc": 903,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:27:41",
+"tries": 1,
+"chars": 20150,
+"bundle_sha": "105dd9bb1f014ff240a95e158310d82eb4505d55b0f037c13a7f6baca0b61548",
+"prompt_sha": "94a6bf3d99f4d0ba4ab2570538c000bc825019d251481b7de018a73c6d4526b5",
+"meta": {
+"px": [
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+]
+],
+"patches": 1872
+}
+}

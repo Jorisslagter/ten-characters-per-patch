@@ -1,0 +1,31 @@
+## lock_pkg
+EXTERNAL ../../tokenizer/bin/krimp not present
+exit=0
+## verify_lock
+                                   ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH/rel2/pkg/exp/../../tokenizer/bin/krimp'
+## analysis
+exit=0
+NUM /post_meta/weighted 1728401.0 1728401.000000001
+## tables
+tables ok
+TABLES_IDENTICAL
+## cargo
+renderer_b:
+Cargo.lock
+Cargo.toml
+src
+
+renderer_b/src:
+beeld.rs
+lib.rs
+main.rs
+    Finished `release` profile [optimized] target(s) in 22.23s
+build
+deps
+examples
+incremental
+librenderer_b.d
+librenderer_b.rlib
+renderer_b
+renderer_b.d

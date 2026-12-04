@@ -1,0 +1,74 @@
+{
+"answer": "The document came back as four low-resolution images, and many hashes and values are too small for me to read reliably. I've answered only the ones I could read with reasonable confidence, and marked the rest `?`.\n\n2: 2b23b1a215a3\n8: 9784\n18: 9d7a8df81694\n29: 780751ac7b94\n33: 0c48e9a9cb2c\n34: 824\n37: efb79a14a580\n43: 2262\n47: 2398\n50: dccb60e73252\n1: ?\n3: ?\n4: ?\n5: ?\n6: ?\n7: ?\n9: ?\n10: ?\n11: ?\n12: ?\n13: ?\n14: ?\n15: ?\n16: ?\n17: ?\n19: ?\n20: ?\n21: ?\n22: ?\n23: ?\n24: ?\n25: ?\n26: ?\n27: ?\n28: ?\n30: ?\n31: ?\n32: ?\n35: ?\n36: ?\n38: ?\n39: ?\n40: ?\n41: ?\n42: ?\n44: ?\n45: ?\n46: ?\n48: ?\n49: ?",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1967,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2044,
+"cache_read_input_tokens": 1967,
+"output_tokens": 3
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4011,
+"cache_read_input_tokens": 1967,
+"output_tokens": 2921
+},
+"thinking": 2531,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-haiku-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 14856,
+"call": {
+"x": "X14",
+"task": "lookup",
+"cond": "k6",
+"model": "claude-haiku-5-5",
+"doc": 2,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:40:48",
+"tries": 1,
+"chars": 20159,
+"bundle_sha": "ae5541a99c6038be7537deafb9e717831e03b172f744b9d404090ffc539788dd",
+"prompt_sha": "6c132145aa7782c3b6752391e32d4ff5a2b6bf77f82b786011d2c97a07ea376f",
+"meta": {
+"px": [
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+]
+],
+"patches": 1872
+}
+}

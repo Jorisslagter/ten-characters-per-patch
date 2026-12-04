@@ -1,0 +1,74 @@
+{
+"answer": "1: instance level start values\n2: achieve (at least) the desired power.\n3: an effect-size of 0. Try changing your effect-size.\"\n4: `solve_power`; declared here so they exist (as\n5: used for one tail. Use alpha/2 for two-sided\n6: f2(effect_size, df_num, df_denom, alpha, ncc=1):\n7: requires inspect? and not generic across tests\n8: of observations.\n9: ratio are for ttest_ind,\n10: parameter that was set to None in the call.\n11: it_upp, df, d * np.sqrt(nobs))\n12: in the one-way ANOVA. Default is 2.\n13: power``, mainly for debugging purposes.\n14: degrees of freedom, (number of constraints)\n15: inding problem for effect_size, starting small seems to\n16: `solve_power` has been called.\n17: ity(self, *args, **kwds):\n18: for one way anova with k equal sized groups\n19: {key} because effect_size is \"\n20: or(\"possible endless loop (500 NaNs)\")\n21: effect_size < 0 else 'positive'}. A \"\n22: this in the subclass to get informative docstring\n23: * std_null - crit_power * std_alternative, 0) / diff) ** 2\n24: thods, generic methods return nan with negative d\n25: nct._cdf(crit_low, df, d*np.sqrt(nobs))\n26: \"nobs1\", \"ratio\") and alternative in (\n27: to be ``None``, all others need numeric values\n28: only one tail of two-sided test.\n29: power(effect_size, nobs, alpha, k_groups=2, df=None):\n30: power is satisfied for all positive sample sizes, then",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1732,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2488,
+"cache_read_input_tokens": 1732,
+"output_tokens": 559
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4220,
+"cache_read_input_tokens": 1732,
+"output_tokens": 592
+},
+"thinking": 0,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-opus-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 5978,
+"call": {
+"x": "X7",
+"task": "code",
+"cond": "p5",
+"model": "claude-opus-5-5",
+"doc": 1,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:32:34",
+"tries": 1,
+"chars": 19994,
+"bundle_sha": "e62fd180bb4ec96e89aa09dfd23e852d705fd8605ee149ba06404eed006d0833",
+"prompt_sha": "8c9913002749ab7f45455cbe8d86de46d99afc04a46ea15f3eacb88d219c6169",
+"meta": {
+"px": [
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+]
+],
+"patches": 2340
+}
+}

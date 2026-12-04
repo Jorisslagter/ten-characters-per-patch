@@ -1,0 +1,74 @@
+{
+"answer": "Note: the document came back as low-resolution images, so some values may be misread. Hashes I could not read with confidence are marked ?.\n\n1: 4752ccede0fe\n2: 204d81349bf1\n3: 622\n4: ?\n5: ?\n6: ?\n7: ?\n8: ?\n9: 855863c831c9\n10: ?\n11: ?\n12: 398\n13: fc7c1acf7ee6\n14: ?\n15: ?\n16: 9677f7ead094\n17: ?\n18: fcdbadf14889\n19: 1d3f2c933c65\n20: 3452\n21: 8441\n22: 98f715eb49a3\n23: ?\n24: 3f3ef91196e2\n25: ee33481c8625\n26: ?\n27: 3198\n28: ?\n29: ?\n30: ada44e4f74c2\n31: ?\n32: ?\n33: ?\n34: 5180e798b554\n35: a7af01026014\n36: d1a22e6a713d\n37: ?\n38: df79ed2041bc\n39: 7a621197af08\n40: 254\n41: 765ed6e2ce1c\n42: ?\n43: ?\n44: ?\n45: 462\n46: ?\n47: ?\n48: ?\n49: a082cb823ee6\n50: ?",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1967,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2044,
+"cache_read_input_tokens": 1967,
+"output_tokens": 8
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 4011,
+"cache_read_input_tokens": 1967,
+"output_tokens": 8589
+},
+"thinking": 8144,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-haiku-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 36547,
+"call": {
+"x": "X14",
+"task": "lookup",
+"cond": "s6",
+"model": "claude-haiku-5-5",
+"doc": 3,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:39:07",
+"tries": 1,
+"chars": 20177,
+"bundle_sha": "e6ae859b2e6b4a9229def9051c4b4c6fcb04ef2cdfcbb503cb8fe01ba71be084",
+"prompt_sha": "c3c465976df0d7f11c6b07d397fc585f34cf33eeb6ffceeb9083c0a6242d834d",
+"meta": {
+"px": [
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+],
+[
+1092,
+336
+]
+],
+"patches": 1872
+}
+}

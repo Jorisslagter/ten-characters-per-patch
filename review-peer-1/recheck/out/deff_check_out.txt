@@ -1,0 +1,4 @@
+Opus: zero errors, DEFF* = n*ln(0.98)/ln(0.05) = 3.237
+Sonnet: zero errors, DEFF* = n*ln(0.98)/ln(0.05) = 1.619
+Fable (k scaled): bound at deff=1 = 0.0196; DEFF* = 1.030
+Fable (k fixed at 1): DEFF* = 1.020

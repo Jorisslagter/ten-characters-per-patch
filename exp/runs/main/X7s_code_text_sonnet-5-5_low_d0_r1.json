@@ -1,0 +1,54 @@
+{
+"answer": "1: plementation with double loop\n2: are in rows, category levels in columns.\n3: _a + term_b - term_c) / (1 - agree_exp)**2 / nobs\n4:  2, 3' and wt is either linear or toeplitz means that the\n5:  * (freq_col[:, None] + freq_row)**2\n6: (table, method=\"fleiss\"):\n7:  matrix. For computing the variance of kappa, the maximum of the\n8:  and hypothesis tests for fleiss_kappa\n9:  = _int_ifclose(100 - 0.025 * 200)[1]\n10: / nobs - agree_exp) / (1 - agree_exp)\n11: histogramdd``. This is useful if we want to merge\n12: ters(data, n_cat=None):\n13: ree_exp + agree_exp**2 - term_c.sum())\n14:  of weights depends on the wt argument.\n15:  unweighted kappa, or \"Weighted\" if a weight\n16:  then an instance of KappaResults is returned.\n17:  * table).sum() / nobs / (weights * prob_exp).sum()\n18:  condition, Fleiss' and Randolph's kappa provide lower\n19:  for weighted version\n20:  None] * w).sum(0)\n21: nge(n_cat)  # for return only, assumed cat levels\n22:  to create required data format from raw data\n23:  = self[\"kappa\"] + delta\n24:  - x)) < 1e-14:\n25:  the levels themselves.\n26:  for H0: kappa=0, is standard normal distributed.\n27:  results of two raters, one rater in rows, second\n28:  (2005) multirater kappa which assumes a uniform\n29:  returns Fleiss' kappa which uses the sample margin\n30:  unique rows and bincount",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1748,
+"cache_read_input_tokens": 0,
+"output_tokens": 25
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 7670,
+"cache_read_input_tokens": 1748,
+"output_tokens": 3
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 9418,
+"cache_read_input_tokens": 1748,
+"output_tokens": 703
+},
+"thinking": 81,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-sonnet-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 6539,
+"call": {
+"x": "X7s",
+"task": "code",
+"cond": "text",
+"model": "claude-sonnet-5-5",
+"doc": 0,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:28:52",
+"tries": 1,
+"chars": 19690,
+"bundle_sha": "b762a2da336b6d9699cb701101084392084d47361bf5b232ee2181c4d3e08e9c",
+"prompt_sha": "bf4008c21fd354a8c398e965db5f38c74a8120bcff9c02fcb0410eb92898f529",
+"meta": {}
+}

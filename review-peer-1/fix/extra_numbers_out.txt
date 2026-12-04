@@ -1,0 +1,33 @@
+== F6 wrap rule (core.wrap, brk=space): cut after the last space/pilcrow if it lies within the last 40 columns, else at the column limit
+p5: 432 of 1320 row breaks inside a token (32.7%), ncol 195
+p6: 325 of 1044 row breaks inside a token (31.1%), ncol 234
+H11_span p6 (wrong, n, abstained): {'same row': [1, 284, 0], 'label and hash on different rows': [1, 117, 0], 'label split': [1, 79, 0]}
+H11_span m6: {'same row': [1, 361, 0], 'label and hash on different rows': [15, 71, 15], 'hash split': [35, 36, 34], 'label split': [0, 12, 0]}
+p6: 79 of 480 hash items have the step label split across rows; 1 of them wrong
+H11 p6 comparison: split_items_err_in_p6 = 0 of 36 items that are split under m6
+H11 whole items: 444 = 361 + 71 + 12
+
+== F9 printed bounds (formula 1-0.05^(1/n), one-sided 95%, zero errors); results.json holds two-sided Clopper-Pearson
+n=240: 1.24%
+n=120: 2.47%
+n=80: 3.68%
+results.json H6 two-sided CP uppers: {'opus:rgba': 1.53, 'opus:rgb3': 1.53, 'opus:alpha': 4.51, 'fable:rgba': 3.03}
+H4 Opus in results.json (two-sided):  {'noncorrect': 3, 'abstained': 0, 'upper': 0.7075982261787134}
+H4 one-sided CP bound 0/3: 63.2%
+H4 one-sided CP bound 0/15: 18.1%
+H4 one-sided CP bound 0/28: 10.1%
+
+== F5 H8 high effort
+p5 doc 1 output_tokens 566
+p5 doc 2 output_tokens 1083
+p5 doc 3 output_tokens 546
+p5 doc 4 output_tokens 554
+p5 doc 5 output_tokens 566
+p5 doc 6 output_tokens 541
+text doc 1 output_tokens 557
+text doc 2 output_tokens 550
+text doc 3 output_tokens 546
+text doc 4 output_tokens 554
+text doc 5 output_tokens 566
+text doc 6 output_tokens 541
+H8:high {'ratio': 1.164, 'lo95': 1.0, 'up95': 1.483, 'a': 642.667, 'b': 552.333, 'docs': 6} ci [1.0, 1.487]

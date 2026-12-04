@@ -1,0 +1,54 @@
+{
+"answer": "1: ?\n2: ?\n3: ?\n4: ?\n5: ?\n6: ?\n7: ?\n8: ?\n9: ?\n10: ?\n11: ?\n12: ?\n13: ?\n14: ?\n15: ?\n16: ?\n17: ?\n18: ?\n19: ?\n20: ?\n21: ?\n22: ?\n23: ?\n24: ?\n25: ?\n26: ?\n27: ?\n28: ?\n29: ?\n30: ?",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1713,
+"cache_read_input_tokens": 0,
+"output_tokens": 25
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 44,
+"cache_read_input_tokens": 1713,
+"output_tokens": 8
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 1757,
+"cache_read_input_tokens": 1713,
+"output_tokens": 239
+},
+"thinking": 55,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-sonnet-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 2857,
+"call": {
+"x": "X7s",
+"task": "code",
+"cond": "closed",
+"model": "claude-sonnet-5-5",
+"doc": 3,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:35:16",
+"tries": 1,
+"chars": 19961,
+"bundle_sha": "564bd42cce99c046fde2b16b03f200b072720616e88f03cdfd59e93f1fdd4d11",
+"prompt_sha": "8e0fd553e4c09e8fb1b40526d284115c0499b84583c6a5f8e19cd3f09e16e596",
+"meta": {}
+}

@@ -1,0 +1,12 @@
+[package]
+name = "renderer_b"
+version = "0.1.0"
+edition = "2024"
+description = "Renderer B of the paper 'Ten Characters per Patch': text to 1092 px pages on the 28-px patch grid"
+
+[dependencies]
+ab_glyph = "0.2"
+png = "0.18"
+
+[profile.release]
+opt-level = 3

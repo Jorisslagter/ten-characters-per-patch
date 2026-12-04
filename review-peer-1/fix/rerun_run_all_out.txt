@@ -1,0 +1,12 @@
+
+Traceback (most recent call last):
+  File "$SCRATCH/exp/verify_lock.py", line 8, in <module>
+    f = os.path.join(H, p[1]); d = open(f, 'rb').read()
+FileNotFoundError: [Errno 2] No such file or directory: '$SCRATCH/exp/../../tokenizer/bin/krimp'
+NUM /post_meta/weighted 1728401.0 1728401.000000001
+tables ok
+TABLES_IDENTICAL
+    Finished `release` profile [optimized] target(s) in 10.48s
+KRIMP_BIN $SCRATCH/rb/target/release/krimp
+renderer B bundles matching stored bundle_sha: 60/60
+outputs in $SCRATCH

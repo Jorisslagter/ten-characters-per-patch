@@ -1,0 +1,74 @@
+{
+"answer": "1: 09642ccab67e\n2: step_004\n3: 6\n4: 15\n5: d558f54d98b9\n6: step_125\n7: acb25a97df43\n8: step_082\n9: c2d9b9c786e4\n10: 085e4facb0d3\n11: 7\n12: 16ba85d9678a",
+"subtype": "success",
+"is_error": false,
+"stop": "end_turn",
+"requests": [
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 1311,
+"cache_read_input_tokens": 0,
+"output_tokens": 24
+},
+{
+"input_tokens": 2,
+"cache_creation_input_tokens": 2488,
+"cache_read_input_tokens": 1311,
+"output_tokens": 5
+}
+],
+"total": {
+"input_tokens": 4,
+"cache_creation_input_tokens": 3799,
+"cache_read_input_tokens": 1311,
+"output_tokens": 1155
+},
+"thinking": 1019,
+"tool_calls": [
+"mcp__doc__read_document"
+],
+"served": [
+"claude-opus-5-5"
+],
+"cli": "2.1.333",
+"num_turns": 2,
+"tools": [
+"mcp__doc__read_document"
+],
+"duration_ms": 10310,
+"call": {
+"x": "X8",
+"task": "computed",
+"cond": "p5",
+"model": "claude-opus-5-5",
+"doc": 7,
+"effort": "low",
+"rep": 1
+},
+"started": "2026-12-01T19:33:20",
+"tries": 1,
+"chars": 20167,
+"bundle_sha": "bd0027d9740f25e23e9025e78f157c266b57ce75fdfb9ff1c9a0b685bea1bca7",
+"prompt_sha": "e5a0fe750867b76efd34e40251da492f82006afbe41ed2b092c4b185d586e897",
+"meta": {
+"px": [
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+],
+[
+1092,
+420
+]
+],
+"patches": 2340
+}
+}

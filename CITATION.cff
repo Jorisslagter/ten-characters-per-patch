@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Ten Characters per Patch: Cost, Exact Recall and Errors When Claude Reads Its Context as Images"
+authors:
+  - family-names: Slagter
+    given-names: Joris
+repository-code: "https://github.com/Jorisslagter/ten-characters-per-patch"
+url: "https://github.com/Jorisslagter/ten-characters-per-patch"
+date-released: 2026-12-04
+license: "PolyForm-Noncommercial-1.0.0"
+preferred-citation:
+  type: article
+  title: "Ten Characters per Patch: Cost, Exact Recall and Errors When Claude Reads Its Context as Images"
+  authors:
+    - family-names: Slagter
+      given-names: Joris
+  year: 2026
+  month: 12
+  url: "https://github.com/Jorisslagter/ten-characters-per-patch"
